@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+
+{% block body %}
+<div class="page">
+  <header class="header">
+    <h1 class="title">claude squad</h1>
+    <div class="headerActions">
+      <a
+        class="headerButton"
+        href="https://github.com/smtg-ai/claude-squad"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GitHub</a
+      >
+      <a
+        href="https://github.com/smtg-ai/claude-squad#readme"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="headerButton"
+        >Docs</a
+      >
+      <button
+        id="theme-toggle"
+        class="themeToggle"
+        aria-label="Switch to dark mode"
+        title="Switch to dark mode"
+      ></button>
+    </div>
+  </header>
+  <main class="main">
+    <p class="tagline">
+      Manage multiple AI agents like <span class="highlight">Claude Code</span>,
+      <span class="highlight">Codex</span>, and <span class="highlight">Aider</span>.
+      <br /><span class="tenx">10x</span> your productivity
+    </p>
+
+    <div class="demoVideo">
+      <video
+        controls
+        autoplay
+        muted
+        loop
+        playsinline
+        class="video"
+        src="https://github.com/user-attachments/assets/aef18253-e58f-4525-9032-f5a3d66c975a"
+      ></video>
+    </div>
+
+    <div class="installation">
+      <h2>Installation</h2>
+      <h3>Via Homebrew</h3>
+      <div class="codeBlockWrapper">
+        <pre class="codeBlock"><code>brew install claude-squad</code></pre>
+        <button
+          class="copyButton"
+          data-copy-text="brew install claude-squad"
+          aria-label="Copy to clipboard"
+          title="Copy to clipboard"
+        ></button>
+      </div>
+      <br />
+      <h3>Via Shell Script</h3>
+      <div class="codeBlockWrapper">
+        <pre class="codeBlock"><code>curl -fsSL https://raw.githubusercontent.com/smtg-ai/claude-squad/main/install.sh | bash</code></pre>
+        <button
+          class="copyButton"
+          data-copy-text="curl -fsSL https://raw.githubusercontent.com/smtg-ai/claude-squad/main/install.sh | bash"
+          aria-label="Copy to clipboard"
+          title="Copy to clipboard"
+        ></button>
+      </div>
+      <p class="prerequisites">Prerequisites: tmux, gh (GitHub CLI)</p>
+    </div>
+
+    <div class="features">
+      <h2>Why use Claude Squad?</h2>
+      <ul>
+        <li>Supervise multiple agents in one UI</li>
+        <li>Isolate tasks in git workspaces</li>
+        <li>Review work before shipping</li>
+      </ul>
+    </div>
+  </main>
+  <footer class="footer">
+    <p class="copyright">
+      &copy; {{ current_year }} Claude Squad. Licensed under
+      <a
+        href="https://github.com/smtg-ai/claude-squad/blob/main/LICENSE.md"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GNU AGPL v3.0</a
+      >
+    </p>
+  </footer>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', path='js/theme-toggle.js') }}"></script>
+<script src="{{ url_for('static', path='js/copy-button.js') }}"></script>
+{% endblock %}

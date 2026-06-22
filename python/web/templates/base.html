@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes"
+    />
+
+    <title>{% block title %}Claude Squad - Manage Multiple AI Code Assistants{% endblock %}</title>
+    <meta
+      name="description"
+      content="A terminal app that manages multiple AI code assistants (Claude Code, Codex, Aider, etc.) in separate workspaces, allowing you to work on multiple tasks simultaneously."
+    />
+    <meta
+      name="keywords"
+      content="claude, claude squad, ai, code assistant, terminal, tmux, claude code, codex, aider"
+    />
+    <meta name="author" content="smtg-ai" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Claude Squad" />
+    <meta
+      property="og:description"
+      content="A terminal app that manages multiple AI code assistants in separate workspaces"
+    />
+    <meta property="og:url" content="https://github.com/smtg-ai/claude-squad" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Claude Squad" />
+    <meta
+      name="twitter:description"
+      content="A terminal app that manages multiple AI code assistants in separate workspaces"
+    />
+
+    <link rel="icon" href="{{ url_for('static', path='favicon.ico') }}" />
+
+    <!-- Geist + Geist Mono (Next.js loads these via next/font/google) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Font CSS variables injected by Next.js layout (geistSans.variable / geistMono.variable). */
+      :root {
+        --font-geist-sans: "Geist", "Geist Fallback", -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        --font-geist-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, SFMono-Regular,
+          Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+    </style>
+
+    <link rel="stylesheet" href="{{ url_for('static', path='css/globals.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', path='css/page.css') }}" />
+    {% block head_extra %}{% endblock %}
+  </head>
+  <body>
+    {% block body %}{% endblock %}
+    {% block scripts %}{% endblock %}
+  </body>
+</html>
